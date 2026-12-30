@@ -8,7 +8,7 @@ In this project, I extended my 16S rRNA amplicon analysis of hyper-arid Atacama 
 
 * **`images/`** — Seven 300 DPI publication-grade figures covering MetaCyc pathway LEfSe, taxonomic biomarkers, shared/unique ASV Venn diagram, co-occurrence hub network, Phylum-level network chord diagram, Random Forest ROC-AUC curve, and top biomarker genera.
 * **`results/`** — Predicted MetaCyc pathway abundance table with descriptions (`path_abun_unstrat_descrip.tsv.gz`) and network topology metrics (`network_topology_stats.csv`).
-* **`scripts/`** — Reproducible R scripts (`part1_func_and_lefse.R`, `part2_venn_network_ml.R`, and `fix_plots_tutorial.R`) used for statistical modeling and plotting.
+* **`scripts/`** — Reproducible R scripts (`part1_func_and_lefse.R`, `part2_venn_network_ml.R`, `fix_plots_tutorial.R`) and full workflow documentation (`PICRUSt2_Microeco_Workflow_Guide.md`).
 
 ---
 
